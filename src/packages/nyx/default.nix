@@ -4,7 +4,6 @@
   fonts,
   hyprland,
   graphics,
-  herdr,
   init,
   jujutsu,
   kernel,
@@ -29,6 +28,7 @@ let
     bash
     bat
     cacert
+    calibre
     coreutils
     curl
     devenv
@@ -36,12 +36,12 @@ let
     dbus
     eza
     fonts
+    gcc
     gcr_3 # prompt for gnome-keyring
     git
     gnome-keyring
     google-chrome
     graphics
-    herdr
     hyprland
     init
     jujutsu
@@ -50,12 +50,14 @@ let
     kitty
     kmod
     libcap.lib
+    libgcc.lib
     libvdpau-va-gl
     linker
     locale
     nix
     nixd
     nvim
+    nodejs
     openssh
     openssl.out
     pam
@@ -74,6 +76,7 @@ let
     sudo
     tmux
     uv
+    wl-clipboard
     wpa_supplicant
     xdg-utils
     zed

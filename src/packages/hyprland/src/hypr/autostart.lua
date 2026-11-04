@@ -16,5 +16,6 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("@pipewire_binary@")
   hl.exec_cmd("@wireplumber_binary@")
   hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
+  hl.exec_cmd("hc server start")
 end
 )
