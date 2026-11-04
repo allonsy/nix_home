@@ -20,6 +20,7 @@ stdenv.mkDerivation {
     cp ${pkgs.linux-pam}/bin/unix_chkpwd $out/setuid
     cp bless_suid.sh $out/bin
     cp hostname $out/etc/hostname
+    cp resolv.conf $out/etc/resolv.conf
 
     mkdir -p $out/lib
     cp -r ${pkgs.glibc}/lib/* $out/lib
@@ -53,8 +54,8 @@ stdenv.mkDerivation {
     ln -s ${vars.systemd.systemPath}/modprobe@.service ${vars.systemd.systemPath}/sysinit.target.wants/modprobe@amdgpu.service
     ln -s ${vars.systemd.systemPath}/modprobe@.service ${vars.systemd.systemPath}/sysinit.target.wants/modprobe@iwlmvm.service
 
-    ln -s ${vars.systemd.systemPath}/wpa_supplicant@.service ${vars.systemd.systemPath}/network.target.wants/wpa_supplicant@wlo1.service
-    ln -s ${vars.systemd.systemPath}/dhcpcd@.service ${vars.systemd.systemPath}/network.target.wants/dhcpcd@wlo1.service
+    # ln -s ${vars.systemd.systemPath}/wpa_supplicant@.service ${vars.systemd.systemPath}/network.target.wants/wpa_supplicant@wlo1.service
+    ln -s ${vars.systemd.systemPath}/dhcpcd@.service ${vars.systemd.systemPath}/network.target.wants/dhcpcd@enp6s0.service
     ln -s ${vars.systemd.systemPath}/bless-suid.service ${vars.systemd.systemPath}/local-fs.target.wants/
 
   '';
