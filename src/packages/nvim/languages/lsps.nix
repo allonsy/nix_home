@@ -35,4 +35,15 @@ pkgs: [
       "Cargo.toml"
     ];
   }
+  {
+    name = "lua-ls";
+    cmd = [
+      "${pkgs.lua-language-server}/bin/lua-language-server"
+    ];
+    filetypes = [ "lua" ];
+    root_markers = [
+      ".jj"
+      ".git"
+    ];
+  }
 ]

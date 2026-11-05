@@ -76,7 +76,8 @@ vim.keymap.set('n', 'gt', telescope_builtin.lsp_type_definitions, { desc = 'Goto
 vim.keymap.set('n', 'ga', vim.lsp.buf.code_action, { desc = 'Goto Code Actions' })
 vim.keymap.set('n', 'gw', vim.lsp.buf.rename, { desc = 'LSP Rename' })
 vim.keymap.set('n', 'gf', function() vim.lsp.buf.format() end, { desc = 'LSP Format' })
-vim.keymap.set('n', 'g.', function() vim.diagnostic.open_float({ scope = 'line' }) end, { desc = 'Show line diagnostics' })
+vim.keymap.set('n', 'g.', function() vim.diagnostic.open_float({ scope = 'line' }) end,
+  { desc = 'Show line diagnostics' })
 
 -- tree sitter
 require('tree-sitter')
